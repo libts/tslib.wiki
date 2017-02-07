@@ -1,4 +1,5 @@
-== WORK IN PROGRESS ==
+## The libts API
+Check out the [tests](https://github.com/kergoth/tslib/tree/master/tests) directory for examples how to use it.
 
 `ts_open()`  
 `ts_config()`  
@@ -12,4 +13,5 @@
 `ts_read_raw()`  
 `ts_read_mt()`  
 `ts_reat_raw_mt()`  
-`int (*ts_error_fn)(const char *fmt, va_list ap);`  
+
+The API is documented in [our man pages](https://github.com/kergoth/tslib/tree/master/doc). Possibly there will be distributors who provide them online, like [Debian had done for tslib-1.0](https://manpages.debian.org/wheezy/libts-bin/index.html). As soon as there are up-to-date html pages hosted somewhere, we'll link the functions above to it.
