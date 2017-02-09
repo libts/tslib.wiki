@@ -23,6 +23,10 @@ The API is documented in [our man pages](https://github.com/kergoth/tslib/tree/m
 
 TODO
 
+## dependencies
+
+* libc (with libdl if you build it dynamically linked)
+
 ## related libraries
 
 * [libevdev](https://www.freedesktop.org/wiki/Software/libevdev/) - access wrapper for [event device](https://en.wikipedia.org/wiki/Evdev) access, uinput too ("Linux API")
