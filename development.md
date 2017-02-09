@@ -1,3 +1,6 @@
+## how to contribute
+Ideally you fork the project on github, make your changes and create a pull request. You can, however, send your patch to the current maintainer, [Martin Kepplinger](mailto:martink@posteo.de) too. We don't have a mailing list at the moment.
+
 ## module development notes
 TODO
 
