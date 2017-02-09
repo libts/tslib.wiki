@@ -1,5 +1,10 @@
 ## how to contribute
-Ideally you fork the project on github, make your changes and create a pull request. You can, however, send your patch to the current maintainer, [Martin Kepplinger](mailto:martink@posteo.de) too. We don't have a mailing list at the moment.
+Ideally you fork the project on github, make your changes and create a pull request. You can, however, send your patch to the current maintainer, [Martin Kepplinger](mailto:martink@posteo.de) too. We don't have a mailing list at the moment. Before you send changes, it would be awesome if you checked the following:
+* update the NEWS file's changelog if you added a feature
+* update or add man pages if applicable
+* update the README if applicable
+* add a line containing `Fixes #XX` in your git commit message; XX being the github issue's number if you fix an issue
+* update the wiki
 
 ## module development notes
 TODO
