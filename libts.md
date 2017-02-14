@@ -1,4 +1,4 @@
-# libts - the touch screen access and filtering library
+# libts - the touch screen filtering library
 ## The libts API
 Check out the [tests](https://github.com/kergoth/tslib/tree/master/tests) directory for examples how to use it.
 
@@ -44,5 +44,19 @@ TODO
 TODO
 
 ## Symbols in Versions
-
-TODO
+|Name | Introduced|
+| --- | --- |
+|`ts_close` | 1.0 |
+|`ts_config` | 1.0 |
+|`ts_reconfig` | 1.3 |
+|`ts_setup` | 1.4 |
+|`ts_error_fn` | 1.0 |
+|`ts_fd` | 1.0 |
+|`ts_load_module` | 1.0 |
+|`ts_open` | 1.0 |
+|`ts_option` | 1.1 |
+|`ts_read` | 1.0 |
+|`ts_read_mt` | 1.3 |
+|`ts_read_raw` | 1.0 |
+|`ts_read_raw_mt` | 1.3 |
+|`tslib_parse_vars` | 1.0 |
