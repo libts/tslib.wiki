@@ -9,6 +9,7 @@ TODO
 
 ## configure tslib
 TODO
+configure [filter plugins in ts.conf](https://github.com/kergoth/tslib/wiki/filter-modules)
 
 ## calibrate the touch screen
 TODO
