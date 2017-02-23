@@ -7,10 +7,13 @@ Ideally you fork the project on github, make your changes and create a pull requ
 * update the wiki
 
 ## module development notes
-TODO
+For those creating tslib modules, it is important to note a couple things with regard to handling of the ability for a user to request more than one ts event at a time. The first thing to note is that the lower layers may send up less events than the user requested, because some events may be filtered out by intermediate layers. Next, your module should send up just as many events as the user requested in nr. If your module is one that consumes events, such as variance, then you loop on the read from the lower layers, and only send the events up when
+
+1. you have the number of events requested by the user, or
+2. one of the events from the lower layers was a pen release.
 
 ## coding style
-TODO
+We loosely tie to the [Linux coding style](https://www.kernel.org/doc/html/latest/process/coding-style.html)
 
 ## release procedure
 A release can be done when either
