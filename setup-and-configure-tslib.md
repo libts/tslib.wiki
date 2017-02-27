@@ -28,7 +28,7 @@ Apart from building the latest tarball release by `./configure`, `make` and `mak
 * If you are not using `/dev/fb0`, be sure to set `TSLIB_FBDEVICE`
 
 ## configure tslib
-This is just an example `/etc/ts.conf` file. Touch samples flow from top to bottom.
+This is just an example `/etc/ts.conf` file. Touch samples flow from top to bottom. Use _one_ module_raw that accesses your device, followed by any combination of filter modules.
 
     module_raw input
     module median depth=3
