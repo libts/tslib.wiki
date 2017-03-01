@@ -1,5 +1,5 @@
 ### tslib
-is an abstraction layer for touchscreen events, as well as a filter stack for the manipulation of those events. Here's a short introductory presentation:
+is an abstraction layer for touchscreen events, as well as a filter stack for the manipulation of those events.
 
-[![FOSDEM 2017 - tslib](https://fosdem.org/2017/support/promote/box.png)]
-(https://video.fosdem.org/2017/H.2215/tslib.vp8.webm)
+
+This wiki is a random collection of content around tslib. As soon as a wiki page is useful enough, it becomes a section in the project's README.markdown file and is removed here.
