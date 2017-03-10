@@ -1,14 +1,13 @@
 ## libts and filter plugins (`module`s)
-This is the most portable core part. What exacltly are we talking about
-* TODO
+This is the most portable core part. What exacltly are we talking about:
 
-TODO ./configure setup for building only this, even without tests / tools
+`./configure --disable-option-checking --disable-dependency-tracking --disable-tools --disable-ucb1x00 --disable-corgi --disable-collie --disable-h3600 --disable-mk712 --disable-arctic2 --disable-tatung --disable-dmc --disable-input --disable-touchkit --disable-galax --disable-waveshare`
 
-This should run on a lot of systems
-  - GNU / Linux
-  - Android / Linux
-  - FreeBSD
-  - Haiku (?)
+This builds provides libts and all filters as _shared libraries_, tested under the following operating systems. Please note that test programs that _use_ the library may not be built on all systems, see below.
+  - **GNU / Linux**
+  - **Android / Linux**
+  - **FreeBSD**
+  - **Haiku**
   - Mac OS X (?)
   - Win32 (?)
   - Hurd (?)
@@ -24,7 +23,12 @@ This makes the thing usable in the read world. With this, you have the tslib API
 
 Writing your own plugin is quite easy, in case an existing one doesn't fit.
 
-## `ts_calibrate` and `ts_test` / `ts_test_mt`
+## test program and tools
+ * GNU / Linux - everything
+ * FreeBSD - everything (?)
+ * Android / Linux - everything (?)
+
+### `ts_calibrate` and `ts_test` / `ts_test_mt`
 graphical calibration of the `linear` filter plugin, and graphical test programs.
 
 TODO ./configure setup we are talking about
