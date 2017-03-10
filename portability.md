@@ -14,10 +14,9 @@ This builds provides libts and all filters as _shared libraries_, tested under t
 
 ## input plugins (`module_raw`)
 This makes the thing usable in the read world. With this, you have the tslib API to use it with a device.
-* `input` - evdev input system (many most devices' drivers) should run on
-  - GNU / Linux
-  - Android / Linux
-  - FreeBSD
+  - GNU / Linux - all
+  - Android / Linux - all (?)
+  - FreeBSD - all (?)
   - Haiku `./configure --disable-input --disable-galax --disable-touchkit`
 
 Writing your own plugin is quite easy, in case an existing one doesn't fit.
