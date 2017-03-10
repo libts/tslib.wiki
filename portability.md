@@ -18,28 +18,17 @@ This makes the thing usable in the read world. With this, you have the tslib API
   - GNU / Linux
   - Android / Linux
   - FreeBSD
-
-* TODO list the others. They all run on Linux, but where else?
+  - Haiku `./configure --disable-input --disable-galax --disable-touchkit`
 
 Writing your own plugin is quite easy, in case an existing one doesn't fit.
 
 ## test program and tools
- * GNU / Linux - everything
- * FreeBSD - everything (?)
- * Android / Linux - everything (?)
+ * GNU / Linux - all
+ * FreeBSD - all (?)
+ * Android / Linux - all (?)
+ * Haiku - ts_print, ts_print_raw, ts_finddev
 
-### `ts_calibrate` and `ts_test` / `ts_test_mt`
-graphical calibration of the `linear` filter plugin, and graphical test programs.
-
-TODO ./configure setup we are talking about
-
-They run on
-* GNU / Linux
-* FreeBSD
-* Android / Linux
+help porting missing programs!
 
 ## libts user plugin (a program that uses the tslib API)
-This can be _any third party program_, using tslib's API. so this is of course not a tslib internal plugin.
-* `ts_uinput` (TODO ./configure setup) should run on
-  - Linux
-  - FreeBSD (?)
+This can be _any third party program_, using tslib's API. For Linux, we include `ts_uinput`, but Qt, X11 or anything else can use tslib's API.
