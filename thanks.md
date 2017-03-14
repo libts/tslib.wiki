@@ -1,1 +1,0 @@
-[see the THANKS file](https://github.com/kergoth/tslib/blob/master/THANKS)
