@@ -1,1 +1,0 @@
-#### [see the README section - libts](https://github.com/kergoth/tslib#libts---the-library)
