@@ -1,1 +1,0 @@
-#### [see the README section - tslib development](https://github.com/kergoth/tslib#tslib-development)
