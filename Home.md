@@ -1,1 +1,1 @@
-As soon as a wiki page is useful enough, it becomes part of the project's README.md file and is removed here.
+**This wiki is just a temporary notepad**. As soon as a wiki page is useful enough, it becomes part of the project's README.md file and is removed here.
