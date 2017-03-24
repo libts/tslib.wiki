@@ -1,1 +1,0 @@
-* TODO - Extract some nice images of https://github.com/kergoth/tslib/files/662981/linux_multi-touch_mt_protocol.pdf and explain some input, especially touch and multi touch definitions.
