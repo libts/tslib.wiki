@@ -1,1 +1,0 @@
-#### [see the README's section on filter modules](https://github.com/kergoth/tslib#filter-modules)
