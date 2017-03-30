@@ -1,5 +1,5 @@
 ***
-[![Ginzinger electronic systems](http://www.tslib.org/ginzinger.jpg)](http://www.ginzinger.com)
+[![Ginzinger electronic systems](http://www.tslib.org/ginzinger.svg)](http://www.ginzinger.com)
 
 Ginzinger electronic systems employs Martin and lets him spend parts of his work hours on tslib.
 ***
