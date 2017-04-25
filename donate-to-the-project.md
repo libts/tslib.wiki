@@ -1,1 +1,1 @@
-If you use tslib and like it, you can tip the current maintainer, Martin, bitcoins at `1KjyAaXWUGFuy17T6ZUFBxUTumceJntbpc` and make the the project stay alive.
+If you use tslib and like it, you can tip the current maintainer, Martin, bitcoins at `1KjyAaXWUGFuy17T6ZUFBxUTumceJntbpc` or [![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=merge&url=https://github.com/merge&title=github&language=&tags=github&category=software) and make the the project stay alive.
