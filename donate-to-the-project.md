@@ -1,1 +1,1 @@
-If you use tslib and like it, you can tip the current maintainer, Martin, bitcoins at `1CwXbAQGdz71yGsYKhRjTh45qbLPsHLHwR` and make the the project stay alive.
+If you use tslib and like it, you can tip the current maintainer, Martin, bitcoins at `1CwXbAQGdz71yGsYKhRjTh45qbLPsHLHwR` and help the project to stay maintained.
